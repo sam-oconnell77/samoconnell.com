@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Sam O'Connell — Engineer · Builder · Problem-solver</title>
-<meta name="description" content="Sam O'Connell — Mechanical & Manufacturing Engineering with Management at Trinity College Dublin. I turn problems into things that work, across software and hardware." />
-<meta property="og:title" content="Sam O'Connell — Engineer · Builder · Problem-solver" />
-<meta property="og:description" content="Mechanical & Manufacturing Engineering @ Trinity College Dublin. Innovation, problem-solving and actually shipping." />
+<title>Sam O'Connell · Mechanical &amp; Manufacturing Engineering, Trinity College Dublin</title>
+<meta name="description" content="Sam O'Connell, Mechanical &amp; Manufacturing Engineering with Management student at Trinity College Dublin and member of the Formula Trinity chassis department." />
+<meta property="og:title" content="Sam O'Connell · Mechanical &amp; Manufacturing Engineering, Trinity College Dublin" />
+<meta property="og:description" content="Engineering student at Trinity College Dublin. Formula Trinity chassis department. Past projects in hardware and software." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://sam-oconnell.com/" />
 <meta property="og:site_name" content="Sam O'Connell" />
@@ -14,10 +14,10 @@
 <meta property="og:image" content="https://sam-oconnell.com/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Sam O'Connell — Mechanical & Manufacturing Engineering, Trinity College Dublin, drawn as an engineering title block" />
+<meta property="og:image:alt" content="Sam O'Connell, Mechanical &amp; Manufacturing Engineering, Trinity College Dublin, drawn as an engineering title block" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Sam O'Connell — Engineer · Builder · Problem-solver" />
-<meta name="twitter:description" content="Mechanical & Manufacturing Engineering @ Trinity College Dublin. Innovation, problem-solving and actually shipping." />
+<meta name="twitter:title" content="Sam O'Connell · Mechanical &amp; Manufacturing Engineering, Trinity College Dublin" />
+<meta name="twitter:description" content="Engineering student at Trinity College Dublin. Formula Trinity chassis department. Past projects in hardware and software." />
 <meta name="twitter:image" content="https://sam-oconnell.com/og.png" />
 <link rel="canonical" href="https://sam-oconnell.com/" />
 <meta name="theme-color" content="#0E1116" />
@@ -45,10 +45,10 @@
 
 <style>
 /* ============================================================
-   TOKENS — "The Drawing Board"
+   TOKENS: "The Drawing Board"
    Sam O'Connell: Mechanical & Manufacturing Engineer who builds
    across software and hardware. The site is an engineering
-   drawing / CAD viewport — warm-dark sheet, amber draft line,
+   drawing / CAD viewport: warm-dark sheet, amber draft line,
    green for "built / shipped".
    ============================================================ */
 :root{
@@ -142,7 +142,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--draft);outline-offs
 .cal-tick{position:absolute;left:0;height:1px;width:8px;background:var(--line-2)}
 .cal-tick.major{width:16px;background:var(--muted)}
 .cal-ind{position:absolute;left:8px;width:22px;height:2px;background:var(--draft);box-shadow:0 0 10px var(--draft);transition:top .08s linear}
-/* left:45px, not 50% — the rotated label must clear the major ticks and indicator, which both end at 31px */
+/* left:45px, not 50%: the rotated label must clear the major ticks and indicator, which both end at 31px */
 .cal-read{position:absolute;top:50%;left:45px;transform:translate(-50%,-50%) rotate(90deg);white-space:nowrap;
   font-family:var(--f-mono);font-size:10px;letter-spacing:.32em;color:var(--muted);text-transform:uppercase}
 .cal-pct{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font-family:var(--f-mono);font-size:11px;color:var(--draft);letter-spacing:.1em}
@@ -254,6 +254,15 @@ section{position:relative;padding:clamp(90px,14vh,160px) 0}
 .p-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
 .tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;padding:5px 10px;border:1px solid var(--line);color:var(--paper-dim);border-radius:2px;background:var(--ink)}
 .p-meter{width:170px;flex-shrink:0}
+.proj-group{margin-top:52px;font-family:var(--f-mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--paper-dim);display:flex;justify-content:space-between;gap:16px}
+.proj-group .n{color:var(--muted)}
+.proj-group + .proj-list{margin-top:16px}
+.proj-now{margin-top:16px;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--paper-dim);max-width:70ch;font-size:15px}
+.proj-now b{color:var(--paper);font-weight:500}
+.proj-now a{color:var(--draft);border-bottom:1px solid var(--draft-soft)}
+.p-when{width:120px;flex-shrink:0;text-align:right;font-family:var(--f-mono);padding-top:6px}
+.p-when .k{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.p-when .v{font-size:14px;color:var(--paper)}
 .pm-label{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;margin-bottom:8px}
 .pm-label .val{color:var(--built)}
 .pm-track{height:2px;background:var(--line);position:relative;overflow:hidden}
@@ -329,6 +338,7 @@ footer .amp{color:var(--draft)}
   .about-grid{grid-template-columns:1fr}
   .proj{grid-template-columns:34px 1fr;gap:16px}
   .p-meter{grid-column:1/-1;width:100%;margin-top:14px}
+  .p-when{grid-column:2;text-align:left;width:auto;padding-top:0}
   .log-entry{grid-template-columns:1fr;gap:8px}
   .hero-sub{flex-direction:column}
   .hero-right{text-align:left}
@@ -342,13 +352,13 @@ footer .amp{color:var(--draft)}
 }
 </style>
 <noscript><style>
-/* JS off: no script ever dismisses the boot screen or reveals content — do both in CSS */
+/* JS off: no script ever dismisses the boot screen or reveals content: do both in CSS */
 #boot{display:none}
 body.locked{overflow:auto;height:auto}
 .reveal{opacity:1;transform:none}
 body,a,button,.proj,.int-card,.exp-card{cursor:auto}
 #cur,#curRing{display:none !important}
-/* the meter fills and menu toggle are script-driven — degrade each in CSS (the photo loads fine without JS) */
+/* the meter fills and menu toggle are script-driven: degrade each in CSS (the photo loads fine without JS) */
 .proj .pm-fill{right:var(--rt,20%)}
 header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
 @media (max-width:860px){.nav-toggle{display:none}.nav-links{display:flex;position:static;flex-direction:column;background:none;border-bottom:0;padding:0}header.nav{position:static}}
@@ -384,7 +394,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
   <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">MENU</button>
   <nav class="nav-links" id="navLinks">
     <a href="#about"><span class="ch" aria-hidden="true">01</span>Profile</a>
-    <a href="#projects"><span class="ch" aria-hidden="true">02</span>Work</a>
+    <a href="#projects"><span class="ch" aria-hidden="true">02</span>Projects</a>
     <a href="#achievements"><span class="ch" aria-hidden="true">03</span>Milestones</a>
     <a href="#roles"><span class="ch" aria-hidden="true">04</span>Roles</a>
     <a href="#interests"><span class="ch" aria-hidden="true">05</span>Off the pitch</a>
@@ -407,7 +417,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
           <div class="hero-meta">Dublin, IE<br><b>Originally Cork</b></div>
         </div>
         <div class="hero-right">
-          Mech. &amp; Manufacturing Eng. + Mgmt<br><b>Trinity College Dublin</b><br><span class="now">Always building</span>
+          Mech. &amp; Manufacturing Eng. + Mgmt<br><b>Trinity College Dublin</b><br><span class="now">Formula Trinity · Chassis</span>
         </div>
       </div>
 
@@ -425,17 +435,17 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
 
       <div class="hero-sub">
         <p class="hero-thesis reveal in d1">
-          Mechanical &amp; Manufacturing Engineering student who likes turning problems into things that <b>work</b> —
-          across software, hardware and the occasional startup. Focused on <b>innovation</b>,
-          problem-solving and actually <b>shipping</b>.
+          Third-year engineering student at Trinity. I'm in the <b>chassis department of Formula Trinity</b>,
+          and before that I built a GPS safety tracker, a spoiler-blocking browser extension and a welfare
+          website for first-years in Trinity Hall.
         </p>
         <div class="hero-cta reveal in d2">
-          <a href="#projects" class="btn solid">View work</a>
+          <a href="#projects" class="btn solid">See projects</a>
           <a href="#contact" class="btn">Get in touch</a>
         </div>
       </div>
 
-      <div class="scroll-hint reveal in d3"><span class="ln"></span>Scroll to explore</div>
+      <div class="scroll-hint reveal in d3"><span class="ln"></span>Scroll</div>
     </div>
   </section>
 
@@ -445,21 +455,21 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
       <h2 class="eyebrow reveal"><span class="idx" aria-hidden="true">01</span> Profile</h2>
       <div class="about-grid">
         <div>
-          <p class="about-lead reveal">I like finding <em>innovative solutions</em> to real problems — and then actually building them.</p>
+          <p class="about-lead reveal">I learn best by <em>building things</em>, getting them wrong, and fixing them.</p>
           <div class="about-body reveal d1">
-            <p>I'm <b>Sam O'Connell</b>, a Mechanical &amp; Manufacturing Engineering with Management student at <b>Trinity College Dublin</b> (integrated master's, 2024–2029). I grew up in <b>Cork</b> and moved to Dublin to study, after finishing school at Presentation Brothers College.</p>
-            <p>I build across <b>software and hardware</b> — web platforms like SlotSpace and the Trinity Hall welfare site, browser tools like SpoilerShield, and hardware like Guardian, a child-safety device my project group designed, built and pitched in second year. Whatever the medium, I care about innovation, solving the actual problem, and getting things over the line in a fast-moving, creative world.</p>
-            <p>When I'm not building, I'm usually on a football pitch or chasing the next idea.</p>
+            <p>I'm <b>Sam O'Connell</b>. I study Mechanical &amp; Manufacturing Engineering with Management at <b>Trinity College Dublin</b> (integrated master's, 2024–2029). I'm from <b>Cork</b> and went to school at Presentation Brothers College.</p>
+            <p>This year I joined the <b>chassis department of Formula Trinity</b>, the college's Formula Student team. Before that my projects were a mix of hardware and software: Guardian, a GPS tracker for children that my design group built in six weeks; SpoilerShield, a Chrome extension that started at a hackathon; and a support website for first-year students in Trinity Hall.</p>
+            <p>Outside college I've played competitive football since I was a kid.</p>
           </div>
         </div>
         <div class="spec-card reveal d2">
-          <div class="sc-head"><span>PROFILE</span><span class="ok"><span aria-hidden="true">◇ </span>ACTIVE</span></div>
+          <div class="sc-head"><span>PROFILE</span><span class="ok"><span aria-hidden="true">◇ </span>YEAR 3</span></div>
           <div class="spec-row"><span class="k">Institution</span><span class="v">Trinity College Dublin<small>Integrated master's</small></span></div>
           <div class="spec-row"><span class="k">Course</span><span class="v">Mech. &amp; Manufacturing<small>Engineering with Management</small></span></div>
           <div class="spec-row"><span class="k">Duration</span><span class="v">2024–2029</span></div>
           <div class="spec-row"><span class="k">From</span><span class="v">Cork → Dublin</span></div>
           <div class="spec-row"><span class="k">Tools</span><span class="v">SolidWorks · Python<small>Excel · AI workflows</small></span></div>
-          <div class="spec-row"><span class="k">Strengths</span><span class="v">Problem-solving<small>Leadership &amp; people</small></span></div>
+          <div class="spec-row"><span class="k">Team</span><span class="v">Formula Trinity<small>Chassis department</small></span></div>
         </div>
       </div>
     </div>
@@ -468,87 +478,60 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
   <!-- PROJECTS -->
   <section id="projects">
     <div class="wrap">
-      <h2 class="eyebrow reveal"><span class="idx" aria-hidden="true">02</span> Selected work</h2>
+      <h2 class="eyebrow reveal"><span class="idx" aria-hidden="true">02</span> Projects</h2>
+
+      <h3 class="proj-group reveal"><span>Current</span><span class="n">00</span></h3>
+      <p class="proj-now reveal">No personal projects on the go right now. My engineering time this year goes into <b>Formula Trinity</b>, where I'm in the chassis department (see <a href="#roles">Roles</a>).</p>
+
+      <h3 class="proj-group reveal"><span>Past</span><span class="n">04</span></h3>
       <div class="proj-list">
 
-        <article class="proj reveal" style="--rt:30%">
+        <article class="proj reveal">
           <div class="p-no" aria-hidden="true">/01</div>
           <div class="p-main">
-            <h3><a class="p-title" href="https://slotspace.ie" target="_blank" rel="noopener">SlotSpace<span class="arw" aria-hidden="true">↗</span></a></h3>
-            <div class="p-role">Founder &amp; builder · Web platform</div>
-            <p class="p-desc">A platform that makes booking management quick and easy for small businesses — the ones still running their diary over phone calls and DMs. Businesses build a booking page from ready-made templates with their own photos, hours, services and prices; customers book a slot and get a confirmation email with calendar links. I came up with the idea and built the whole thing — React + Supabase, live at slotspace.ie — and it's now <b style="color:var(--paper)">onboarding its first founding-member pilot businesses</b>.</p>
-            <div class="p-tags"><span class="tag">Booking platform</span><span class="tag">Small business</span><span class="tag">React + Supabase</span><span class="tag">Full-stack</span><span class="tag">Founder</span></div>
-            <div class="p-status">STATUS: <span class="wip"><span aria-hidden="true">◐ </span>live · onboarding pilot businesses</span></div>
+            <h3><span class="p-title">Guardian</span></h3>
+            <div class="p-role">Second-year design project · Mechatronics</div>
+            <p class="p-desc">A tracker that a child clips to their schoolbag, meant to give parents some peace of mind without giving a young child a smartphone. It runs on an Arduino UNO with a SIM808 GPS/GSM module and an accelerometer. It texts a parent when the child arrives at school, shares its location on request, has an SOS button, and sends an alert if the accelerometer picks up what looks like a crash. My group designed, built and pitched it in six weeks, and we showed it at <b style="color:var(--paper)">Trinity's Research &amp; Innovation Showcase 2026</b>.</p>
+            <div class="p-tags"><span class="tag">Arduino</span><span class="tag">GPS/GSM</span><span class="tag">Crash detection</span><span class="tag">Group project</span></div>
+            <div class="p-status">STATUS: <span class="live"><span aria-hidden="true">● </span>finished · showcased</span></div>
           </div>
-          <div class="p-meter" role="meter" aria-label="Build progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70">
-            <div class="pm-label" aria-hidden="true"><span>Build progress</span><span class="val" style="color:var(--draft)">70%</span></div>
-            <div class="pm-track" aria-hidden="true"><span class="pm-fill" style="background:var(--draft);box-shadow:0 0 8px var(--draft)"></span></div>
-            <div class="pm-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
-          </div>
+          <div class="p-when"><span class="k">Year</span><span class="v">2025–26</span></div>
         </article>
 
-        <article class="proj reveal" style="--rt:40%">
+        <article class="proj reveal">
           <div class="p-no" aria-hidden="true">/02</div>
           <div class="p-main">
-            <h3><span class="p-title">Scout → SpoilerShield</span></h3>
-            <div class="p-role">Hackathon team build → ongoing · Browser extension</div>
-            <p class="p-desc">Started as Scout, a customisable browser extension blocking World Cup spoilers, built with my team — <b style="color:var(--paper)">3rd place at the UCC ACM World Cup Hackathon</b>. Since grown into SpoilerShield: a Chrome extension that blurs text and images about any show, film or team you don't want spoiled, using on-device AI (Chrome's built-in Gemini Nano) with Wikipedia and TMDB data — no backend, no telemetry.</p>
-            <div class="p-tags"><span class="tag">Browser extension</span><span class="tag">On-device AI</span><span class="tag">Chrome MV3</span><span class="tag">3rd place</span></div>
-            <div class="p-status">STATUS: <span class="wip"><span aria-hidden="true">◐ </span>v0.3 · in development</span></div>
+            <h3><span class="p-title">Scout, then SpoilerShield</span></h3>
+            <div class="p-role">Hackathon build · Browser extension</div>
+            <p class="p-desc">At the UCC ACM World Cup Hackathon my team built Scout, a browser extension that hid World Cup results until you'd watched the match. We came <b style="color:var(--paper)">3rd</b>. Afterwards I kept working on it and turned it into SpoilerShield, a Chrome extension that blurs text and images about any show, film or team you pick. It uses the small AI model built into Chrome, so nothing leaves your machine. I got it to version 0.3.</p>
+            <div class="p-tags"><span class="tag">Chrome extension</span><span class="tag">On-device AI</span><span class="tag">JavaScript</span><span class="tag">3rd place</span></div>
+            <div class="p-status">STATUS: <span class="live"><span aria-hidden="true">● </span>finished at v0.3</span></div>
           </div>
-          <div class="p-meter" role="meter" aria-label="Build progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">
-            <div class="pm-label" aria-hidden="true"><span>Build progress</span><span class="val" style="color:var(--draft)">60%</span></div>
-            <div class="pm-track" aria-hidden="true"><span class="pm-fill" style="background:var(--draft);box-shadow:0 0 8px var(--draft)"></span></div>
-            <div class="pm-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
-          </div>
+          <div class="p-when"><span class="k">Year</span><span class="v">2026</span></div>
         </article>
 
-        <article class="proj reveal" style="--rt:0%">
+        <article class="proj reveal">
           <div class="p-no" aria-hidden="true">/03</div>
           <div class="p-main">
             <h3><a class="p-title" href="https://trinityhalljcrwelfare.com" target="_blank" rel="noopener">Trinity Hall Welfare<span class="arw" aria-hidden="true">↗</span></a></h3>
-            <div class="p-role">Founder &amp; builder · Web platform</div>
-            <p class="p-desc">A website built around the wellbeing needs of first-year students living in Trinity Hall, Dublin — a searchable directory of support services, 20+ curated helplines and resources, welfare-team events and FAQs, with crisis contacts one tap away. I came up with the idea and built the site — it now <b style="color:var(--paper)">serves over 1,000 students</b>.</p>
-            <div class="p-tags"><span class="tag">Student wellbeing</span><span class="tag">Support directory</span><span class="tag">1,000+ users</span><span class="tag">Founder</span></div>
-            <div class="p-status">STATUS: <span class="live"><span aria-hidden="true">● </span>live</span></div>
+            <div class="p-role">Website · Student welfare</div>
+            <p class="p-desc">While I was on the Trinity Hall welfare team I noticed a lot of first-years didn't know where to go for help, so I built one site that puts it all in one place: support services you can search, more than 20 helplines, welfare events and FAQs, with crisis numbers at the top of every page. It was built for the <b style="color:var(--paper)">1,000+ students</b> living in Halls.</p>
+            <div class="p-tags"><span class="tag">Website</span><span class="tag">Student welfare</span><span class="tag">1,000+ users</span></div>
+            <div class="p-status">STATUS: <span class="live"><span aria-hidden="true">● </span>finished</span></div>
           </div>
-          <div class="p-meter" role="meter" aria-label="Build progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
-            <div class="pm-label" aria-hidden="true"><span>Build progress</span><span class="val">100%</span></div>
-            <div class="pm-track" aria-hidden="true"><span class="pm-fill"></span></div>
-            <div class="pm-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
-          </div>
+          <div class="p-when"><span class="k">Year</span><span class="v">2025–26</span></div>
         </article>
 
-        <article class="proj reveal" style="--rt:0%">
+        <article class="proj reveal">
           <div class="p-no" aria-hidden="true">/04</div>
           <div class="p-main">
-            <h3><span class="p-title">Guardian</span></h3>
-            <div class="p-role">Hardware · Mechatronics</div>
-            <p class="p-desc">A location-tracking safety device children clip to their backpack on the way to school — aimed at parents, as a safe substitute for a smartphone. Arduino UNO + SIM808 GPS/GSM with an accelerometer for crash detection: automatic SMS arrival notifications, live location sharing and a one-press SOS alert. <b style="color:var(--paper)">Designed, built and pitched with my project group in six weeks</b>, then shown at Trinity's Research &amp; Innovation Showcase 2026.</p>
-            <div class="p-tags"><span class="tag">Mechatronics</span><span class="tag">Arduino · GPS/GSM</span><span class="tag">Crash detection</span><span class="tag">6-week build</span></div>
-            <div class="p-status">STATUS: <span class="live"><span aria-hidden="true">● </span>built &amp; showcased</span></div>
-          </div>
-          <div class="p-meter" role="meter" aria-label="Build progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
-            <div class="pm-label" aria-hidden="true"><span>Build progress</span><span class="val">100%</span></div>
-            <div class="pm-track" aria-hidden="true"><span class="pm-fill"></span></div>
-            <div class="pm-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
-          </div>
-        </article>
-
-        <article class="proj reveal" style="--rt:80%">
-          <div class="p-no" aria-hidden="true">/05</div>
-          <div class="p-main">
             <h3><span class="p-title">TOP</span></h3>
-            <div class="p-role">Research · Prototype</div>
-            <p class="p-desc">Token Optimisation Protocol — researching how AI usage costs behave in the real world, and whether a session's cost can be predicted before it's spent. A measurement study over real usage data turned up meaningful findings inside two weeks; a first research paper is in draft.</p>
-            <div class="p-tags"><span class="tag">AI research</span><span class="tag">Cost prediction</span><span class="tag">Measurement study</span><span class="tag">Paper in draft</span></div>
-            <div class="p-status">STATUS: <span class="wip"><span aria-hidden="true">◐ </span>research in progress</span></div>
+            <div class="p-role">Learning project · Data analysis</div>
+            <p class="p-desc">Token Optimisation Protocol was a project with a few friends to work out how much AI tools really cost to use, and whether you could guess what a session would cost before running it. We logged our own usage and went through the numbers. Mostly it was a way to learn: how to set up a small study, clean messy data, and be honest about what the results do and don't show.</p>
+            <div class="p-tags"><span class="tag">Learning project</span><span class="tag">Data analysis</span><span class="tag">AI usage costs</span></div>
+            <div class="p-status">STATUS: <span class="live"><span aria-hidden="true">● </span>finished</span></div>
           </div>
-          <div class="p-meter" role="meter" aria-label="Build progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20">
-            <div class="pm-label" aria-hidden="true"><span>Build progress</span><span class="val" style="color:var(--draft)">20%</span></div>
-            <div class="pm-track" aria-hidden="true"><span class="pm-fill" style="background:var(--draft);box-shadow:0 0 8px var(--draft)"></span></div>
-            <div class="pm-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
-          </div>
+          <div class="p-when"><span class="k">Year</span><span class="v">2026</span></div>
         </article>
 
       </div>
@@ -566,7 +549,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
           <div class="log-body">
             <h3>625 points · 7 H1s</h3>
             <div class="org">Leaving Certificate</div>
-            <p>A maximum-points Leaving Certificate — top of the cohort nationally.</p>
+            <p>Maximum points in the Leaving Certificate.</p>
             <span class="badge win"><span aria-hidden="true">◇ </span>Top result</span>
           </div>
         </div>
@@ -586,7 +569,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
           <div class="log-body">
             <h3>Trinity Entrance Exhibition Award</h3>
             <div class="org">Trinity College Dublin</div>
-            <p>Recognising outstanding results on entry to Trinity.</p>
+            <p>Given by Trinity for Leaving Certificate results on entry.</p>
             <span class="badge"><span aria-hidden="true">◇ </span>Awarded</span>
           </div>
         </div>
@@ -594,7 +577,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
         <div class="log-entry reveal">
           <div class="log-date"><b>2024</b>Competition</div>
           <div class="log-body">
-            <h3>IAMTA Cork Applied Maths Competition — 1st place</h3>
+            <h3>IAMTA Cork Applied Maths Competition, 1st place</h3>
             <div class="org">Irish Applied Maths Teachers' Association</div>
             <p>First place in the Cork regional applied maths competition.</p>
             <span class="badge win"><span aria-hidden="true">◇ </span>1st place</span>
@@ -604,9 +587,9 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
         <div class="log-entry reveal">
           <div class="log-date"><b>2026</b>Hackathon</div>
           <div class="log-body">
-            <h3>UCC ACM World Cup Hackathon — 3rd place</h3>
+            <h3>UCC ACM World Cup Hackathon, 3rd place</h3>
             <div class="org">UCC ACM · with team</div>
-            <p>Third place overall for Scout, a browser extension that blocks unwanted World Cup spoilers.</p>
+            <p>Third overall for Scout, our browser extension that hid World Cup results.</p>
             <span class="badge win"><span aria-hidden="true">◇ </span>3rd place</span>
           </div>
         </div>
@@ -621,22 +604,28 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
       <h2 class="eyebrow reveal"><span class="idx" aria-hidden="true">04</span> Leadership &amp; roles</h2>
       <div class="exp-grid">
         <div class="exp-card reveal">
+          <div class="exp-when"><span>2026–27</span><span class="tag-now"><span aria-hidden="true">● </span>NOW</span></div>
+          <h3>Chassis Department Member</h3>
+          <div class="co">Formula Trinity</div>
+          <p>Member of the chassis department on Trinity's Formula Student team, which designs and builds a single-seater race car each year to race at Formula Student competitions.</p>
+        </div>
+        <div class="exp-card reveal d1">
           <div class="exp-when"><span>2022</span><span>VOLUNTEERING</span></div>
           <h3>Chief Volunteer Coordinator</h3>
           <div class="co">SHARE · Cork</div>
-          <p>Coordinated volunteers for SHARE, the Cork student-run charity supporting the city's elderly — a role built entirely on organisation and people skills.</p>
-        </div>
-        <div class="exp-card reveal d1">
-          <div class="exp-when"><span>2025–26</span><span class="tag-now"><span aria-hidden="true">● </span>NOW</span></div>
-          <h3>Welfare Team Member</h3>
-          <div class="co">Trinity Hall</div>
-          <p>Part of the welfare team supporting first-year students in Trinity's largest residence — the same community my Trinity Hall welfare site was built for.</p>
+          <p>SHARE is a student-run charity in Cork that helps older people in the city. As chief volunteer coordinator I organised the student volunteers.</p>
         </div>
         <div class="exp-card reveal d2">
-          <div class="exp-when"><span>ONGOING</span><span>SOCIETY</span></div>
+          <div class="exp-when"><span>2025–26</span><span>WELFARE</span></div>
+          <h3>Welfare Team Member</h3>
+          <div class="co">Trinity Hall</div>
+          <p>On the welfare team for Trinity Hall, Trinity's biggest first-year residence. That role is where the idea for the Trinity Hall welfare website came from.</p>
+        </div>
+        <div class="exp-card reveal d3">
+          <div class="exp-when"><span>2024–</span><span>SOCIETY</span></div>
           <h3>Member</h3>
           <div class="co">Engineering Society, TCD</div>
-          <p>Active member of Trinity's Engineering Society.</p>
+          <p>Member of Trinity's Engineering Society since first year.</p>
         </div>
       </div>
     </div>
@@ -650,25 +639,25 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
         <div class="int-card reveal">
           <span class="ic-tag"><span aria-hidden="true">// </span>football</span>
           <h3>Competitive soccer</h3>
-          <p>Years of representative football — Cork City, Cobh Ramblers, College Corinthians and Cork Schoolboys. Started every game of Cork Schoolboys' winning All-Ireland campaign.</p>
+          <p>I played for Cork City, Cobh Ramblers, College Corinthians and the Cork Schoolboys league team, and started every game of Cork Schoolboys' run to the All-Ireland title.</p>
           <p class="accent">SFAI U16 All-Ireland Cup winners · 2022</p>
         </div>
         <div class="int-card reveal d1">
           <span class="ic-tag"><span aria-hidden="true">// </span>screen</span>
           <h3>Film &amp; acting</h3>
-          <p>Starred in <em>Vindicta</em> — winner of Best Picture at the First Cut! Youth Film Festival.</p>
+          <p>Played the lead in <em>Vindicta</em>, which won Best Picture at the First Cut! Youth Film Festival.</p>
           <p class="accent">Best Picture · 2022</p>
         </div>
         <div class="int-card reveal d2">
           <span class="ic-tag"><span aria-hidden="true">// </span>making</span>
-          <h3>Building &amp; tinkering</h3>
-          <p>Always have a side project on the go — usually something that mixes software and hardware, and starts with "what if…".</p>
+          <h3>Where projects start</h3>
+          <p>Most of my projects started with something that annoyed me, whether that was a spoiler on my phone or first-years who couldn't find help.</p>
         </div>
         <div class="int-card reveal d3">
           <span class="ic-tag"><span aria-hidden="true">// </span>now</span>
-          <h3>Currently</h3>
-          <p>Getting SlotSpace's first pilot businesses on board and, with TOP, digging into how AI costs can be predicted before they're spent.</p>
-          <p class="accent">SlotSpace · TOP — July 2026</p>
+          <h3>This year</h3>
+          <p>Third year of my degree and my first season with Formula Trinity's chassis department.</p>
+          <p class="accent">December 2026</p>
         </div>
       </div>
     </div>
@@ -679,8 +668,8 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
     <div class="wrap">
       <div class="contact-inner">
         <h2 class="eyebrow reveal"><span class="idx" aria-hidden="true">06</span> Contact</h2>
-        <p class="contact-big reveal">Let's build<br>something <em>good.</em></p>
-        <p class="contact-sub reveal d1">Always up for interesting problems, collaborations and ideas. If you're working on something and need someone who'll actually build it — get in touch.</p>
+        <p class="contact-big reveal">Get in<br><em>touch.</em></p>
+        <p class="contact-sub reveal d1">Email is the quickest way to reach me. My CV is linked below.</p>
         <div class="contact-links reveal d2">
           <a class="c-link" href="mailto:samoconnell06@gmail.com"><span class="k" aria-hidden="true">mail</span> samoconnell06@gmail.com</a>
           <a class="c-link" href="https://www.linkedin.com/in/sam-o-connell/" target="_blank" rel="noopener"><span class="k" aria-hidden="true">in</span> LinkedIn</a>
@@ -695,11 +684,11 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
 
 <footer>
   <span>SAM O'CONNELL <span class="amp" aria-hidden="true">·</span> © 2026 <span class="amp" aria-hidden="true">·</span> DUBLIN</span>
-  <span>Designed &amp; built to spec.</span>
+  <span>Last updated December 2026</span>
 </footer>
 
 <script>
-/* ============ BOOT — must run first: nothing else may stand between the visitor and finish() ============ */
+/* ============ BOOT: must run first: nothing else may stand between the visitor and finish() ============ */
 (function(){
   const boot=document.getElementById('boot'),fill=document.getElementById('bootFill'),pct=document.getElementById('bootPct'),stage=document.getElementById('bootStage');
   const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -727,7 +716,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
   },80);
 })();
 
-/* ============ GEAR TRAIN — the signature. Cursor drives it. ============ */
+/* ============ GEAR TRAIN: the signature. Cursor drives it. ============ */
 (function(){
   const cv=document.getElementById('scope'); if(!cv) return;
   const ctx=cv.getContext('2d'); if(!ctx) return;
@@ -809,7 +798,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
     const c0x=Math.max(R[0]+10, x0);
     const c1x=c0x+R[0]+R[1];
     const c2x=c1x+R[1]+R[2];
-    // idler meshes ABOVE the small gear (gear 1), straight up — stays fully in frame
+    // idler meshes ABOVE the small gear (gear 1), straight up: stays fully in frame
     const idlAng=-Math.PI*0.5;
     const c3x=c1x+Math.cos(idlAng)*(R[1]+R[3]);
     const c3y=cy+Math.sin(idlAng)*(R[1]+R[3]);
@@ -828,7 +817,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
 
     // title-block corner
     ctx.textAlign='left'; ctx.fillStyle='rgba(108,118,136,.85)'; ctx.font='9px JetBrains Mono, monospace';
-    ctx.fillText('DRWG 001 — GEAR TRAIN — SCALE 1:1', 14, H-14);
+    ctx.fillText('DRWG 001 · GEAR TRAIN · SCALE 1:1', 14, H-14);
 
     drive+=(targetDrive-drive)*0.06;
     ang+=drive;
@@ -836,7 +825,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
     if(readA) readA.textContent='RPM '+String(Math.round(rpm)).padStart(3,'0');
     if(readB) readB.textContent='RATIO '+gears[0].z+':'+gears[2].z;
   }
-  /* render only while the hero canvas is on screen — shadowBlur strokes at 60fps are not free */
+  /* render only while the hero canvas is on screen: shadowBlur strokes at 60fps are not free */
   let vis=true, running=false;
   function tick(){ if(!vis){ running=false; return; } frame(); requestAnimationFrame(tick); }
   function start(){ if(!running&&!reduce){ running=true; requestAnimationFrame(tick); } }
@@ -850,7 +839,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
   if(!fine) return;
   const dot=document.getElementById('cur'), ring=document.getElementById('curRing');
   let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
-  /* hidden until the pointer actually moves — keyboard-only visitors never see stray artifacts */
+  /* hidden until the pointer actually moves: keyboard-only visitors never see stray artifacts */
   dot.style.opacity='0'; ring.style.opacity='0';
   addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;dot.style.opacity='';ring.style.opacity='';dot.style.transform='translate('+mx+'px,'+my+'px)';});
   const hot='a,button';
@@ -878,7 +867,7 @@ header.nav{background:rgba(14,17,22,.72);border-bottom:1px solid var(--line)}
   stuck();
 })();
 
-/* ============ MAIL COPY — mailto silently no-ops on machines with no mail client ============ */
+/* ============ MAIL COPY: mailto silently no-ops on machines with no mail client ============ */
 (function(){
   const link=document.querySelector('.c-link[href^="mailto:"]');
   if(!link||!navigator.clipboard) return;
